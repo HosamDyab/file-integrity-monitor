@@ -1,3 +1,5 @@
+![file-integrity-monitor, by Hosam Dyab](docs/banner.webp)
+
 # file-integrity-monitor
 
 [![CI](https://github.com/HosamDyab/file-integrity-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/file-integrity-monitor/actions/workflows/ci.yml)
@@ -60,6 +62,10 @@ This makes it easy to call from cron and to alert on a code other than 0.
 ## Limits
 
 It compares states and does not watch in real time: a file that is changed and restored between two checks goes unnoticed. An attacker with root access who can also read the key can sign a new baseline, so keep the key and a copy of the baseline on another machine.
+
+## Tests
+
+![Test run of file-integrity-monitor, shortened](docs/tests.webp)
 
 ## Development
 
